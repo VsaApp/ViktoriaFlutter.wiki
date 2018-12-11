@@ -1,6 +1,7 @@
 # ViktoriaFlutter
 ## Features
-
+* Calendar
+* Cafetoria
 ## Bugs
 * Show if there is no network connection during the login
 * Fix start shortcut dialog
