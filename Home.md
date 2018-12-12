@@ -6,7 +6,7 @@
 * Show multiple replacement plans (brothers/sisters)
 * Individual notifications
 * ~~Disable short cut dialog option~~
-* Initial page option
+* ~~Initial page option~~
 * Update notifications (APK)
 * Moodle
 * Choose correct unit plan day
