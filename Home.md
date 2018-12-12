@@ -5,7 +5,7 @@
 * (Question form)
 * Show multiple replacement plans (brothers/sisters)
 * Individual notifications
-* Disable short cut dialog option
+* ~~Disable short cut dialog option~~
 * Initial page option
 * Update notifications (APK)
 * Moodle
