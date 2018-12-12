@@ -9,6 +9,8 @@
 * Initial page option
 * Update notifications (APK)
 * Moodle
+* Choose correct unit plan day
+* Open replacement plan on notification click
 ## Bugs
 * Show if there is no network connection during the login
 * ~~Fix start shortcut dialog~~
