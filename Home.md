@@ -8,6 +8,7 @@
 * Disable short cut dialog option
 * Initial page option
 * Update notifications (APK)
+* Moodle
 ## Bugs
 * Show if there is no network connection during the login
 * ~~Fix start shortcut dialog~~
