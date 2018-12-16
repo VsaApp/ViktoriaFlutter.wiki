@@ -3,11 +3,10 @@
 * Calendar
 * Cafetoria
 * (Question form)
-* Show multiple replacement plans (brothers/sisters)
+* ~~Show multiple replacement plans (brothers/sisters)~~
 * Individual notifications
 * ~~Disable short cut dialog option~~
 * ~~Initial page option~~
-* Update notifications (APK)
 * Moodle
 * ~~Choose correct unit plan day~~
 * Open replacement plan on notification click
