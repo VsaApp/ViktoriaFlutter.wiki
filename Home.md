@@ -4,7 +4,7 @@
 * Cafetoria
 * (Question form)
 * ~~Show multiple replacement plans (brothers/sisters)~~
-* Individual notifications
+* ~~Individual notifications~~
 * ~~Disable short cut dialog option~~
 * ~~Initial page option~~
 * Moodle
