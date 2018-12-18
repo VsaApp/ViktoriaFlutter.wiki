@@ -11,6 +11,7 @@
 * ~~Choose correct unit plan day~~
 * Open replacement plan on notification click
 ## Bugs
+* When the date of the unitplan changes, reset all preferences for unti- and replacementplan
 * Show if there is no network connection during the login
 * ~~Fix start shortcut dialog~~
 * ~~Fix notifications (Android 4.x.x)~~
